@@ -1,6 +1,6 @@
 # PickUpPal
 
-A full-stack ride-sharing platform inspired by Uber. The system supports rider, driver, and admin workflows, real-time ride updates through WebSockets, location-based services using Leaflet maps, and a PostgreSQL-backed backend built with Express.js. It was for our Database Sessional Course CSE 216.
+A ride-sharing platform inspired by Uber. The system supports rider, driver, and admin workflows, real-time ride updates through WebSockets, location-based services using Leaflet maps, and a PostgreSQL-backed backend built with Express.js. 
 
 ## Features
 
